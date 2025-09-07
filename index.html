@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pirates of the Caribbean - Tic Tac Toe</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Creepster&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="treasure-chest">
+        <header class="ship-header">
+            <h1 class="pirate-title">⚔️ PIRATES' TIC TAC TOE ⚔️</h1>
+            <p class="subtitle">Ahoy! Battle for the treasure on the high seas!</p>
+        </header>
+
+        <div class="game-container">
+            <div class="player-info">
+                <div class="player player1">
+                    <span class="player-icon">🏴‍☠️</span>
+                    <span class="player-name">Captain Jack</span>
+                </div>
+                <div class="vs">VS</div>
+                <div class="player player2">
+                    <span class="player-icon">💀</span>
+                    <span class="player-name">Davy Jones</span>
+                </div>
+            </div>
+
+            <div class="current-turn">
+                <span id="current-player">Captain Jack's</span> turn to plunder!
+            </div>
+
+            <div class="game-board" id="gameBoard">
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+
+            <div class="game-status" id="gameStatus">
+                Ready to set sail!
+            </div>
+
+            <div class="controls">
+                <button class="pirate-btn" id="resetBtn">🔄 New Adventure</button>
+                <button class="pirate-btn" id="scoreBtn">📊 Treasure Count</button>
+            </div>
+
+            <div class="scoreboard" id="scoreboard">
+                <h3>⚓ Treasure Tally ⚓</h3>
+                <div class="scores">
+                    <div class="score">
+                        <span class="score-label">🏴‍☠️ Captain Jack:</span>
+                        <span id="player1Score">0</span>
+                    </div>
+                    <div class="score">
+                        <span class="score-label">💀 Davy Jones:</span>
+                        <span id="player2Score">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="ship-footer">
+            <p>⚓ May the winds be at your back, ye scurvy dog! ⚓</p>
+        </footer>
+    </div>
+
+    <div class="background-waves"></div>
+    <script src="script.js"></script>
+</body>
+</html>
